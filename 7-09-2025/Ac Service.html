@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lavishly+Yours&family=Margarine&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Headline:wght@200..700&family=PT+Sans+Narrow:wght@400;700&family=Satisfy&family=Sora:wght@100..800&family=Yellowtail&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Lavishly+Yours&family=Margarine&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Headline:wght@200..700&family=PT+Sans+Narrow:wght@400;700&family=Satisfy&family=Sora:wght@100..800&family=Yellowtail&display=swap');
+</style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <title>VVJK HOME SERVICES</title>
+ </head>
+  <style>
+  
+
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Sora',sans-serif , 'Inter', sans-serif;
+    }
+
+    /* Navbar container */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #fff;
+      border-bottom: 1px solid #eee;
+    }
+
+    /* Logo */
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+    .logo img {
+      height: 50px;
+    }
+
+    /* Menu */
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 30px;
+      margin-bottom:1px;
+    }
+
+    .nav-links li  {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .nav-links a  {
+      text-decoration: none;
+      color: #333;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .nav-links li a:hover {
+      color: #a82582;
+    }
+
+
+
+    /* Dropdown */
+    .dropdown {
+      position: relative;
+    }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 20px;
+      left: 0;
+      background: #a82582;
+      min-width: 150px;
+      box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+      z-index: 100;
+    }
+    
+    .dropdown-content a {
+      display: block;
+      padding: 10px;
+      text-decoration: none;
+      color: #ffffff;
+    }
+    .dropdown-content a:hover {
+      background: #ffffff;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    /* Hamburger (hidden on desktop) */
+    .hamburger {
+      display: none;
+      font-size: 26px;
+      cursor: pointer;
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: #fff;
+        flex-direction: column;
+        width: 200px;
+        box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+        padding: 20px;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .hamburger {
+        display: block;
+      }
+    }
+
+    /* Hero Section */
+    .hero{position:relative;width:100%;height:500px;background:url('https://assistor.in/uploads/services/17123933957.jpg') center/cover no-repeat;display:flex;align-items:center;justify-content:center;}
+    .hero::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,0.4);}
+    .hero-content{position:relative;text-align:center;padding:10px 20px;}
+    .hero-content h1{font-size:70px;font-weight:bold;color:#fff;}
+    .hero-content p{margin-top:10px;font-size:15px;text-align:center;color:#fccd0a;}
+    @media(max-width:768px){.hero{height:200px}.hero-content h1{font-size:2rem}.hero-content p{font-size:0.9rem}}
+    @media(max-width:480px){.hero{height:150px}.hero-content h1{font-size:1.5rem}.hero-content p{font-size:0.8rem}}
+
+    /* Service Cards */
+    .container{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1000px;margin:auto;margin-top:50px;}
+    .card{background:#ececec;border-radius:15px;overflow:hidden;box-shadow:0 4px 8px rgba(0,0,0,0.1);transition:0.4s;cursor:pointer;}
+    .card:hover{box-shadow:0 10px 25px rgba(0,0,0,0.2);}
+    .card img{width:100%;height:200px;object-fit:cover;}
+    .card-content{padding:15px;}
+    .card h3{text-align:center;font-size:18px;color:#002060;margin-bottom:10px;}
+    .btn{display:inline-block;margin-left:90px;background:#a92581;color:#fff;padding:10px 15px;border-radius:25px;text-decoration:none;font-size:14px;}
+    .btn:hover{background:#002060;}
+
+    /* Gallery */
+    .gallery-section{text-align:center;max-width:1000px;margin:50px auto;}
+    .gallery-section h2{font-size:28px;font-weight:bold;margin-bottom:25px;color:#002060;}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;}
+    .gallery-item{position:relative;width:100%;aspect-ratio:3/4;border-radius:8px;overflow:hidden;box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+    .gallery-item img{width:100%;height:100%;object-fit:cover;transition:0.5s;}
+    .gallery-item .after{position:absolute;inset:0;opacity:0;transition:0.5s;}
+    .gallery-item:hover .after{opacity:1;}
+    .gallery-item:hover .before{opacity:0;}
+
+    /* How We Work */
+    .how-we-work{background:#a92581;padding:20px;color:#fff;text-align:center;margin-top:80px;}
+    .how-we-work h2{font-size:35px;color:#fccd0a;margin-bottom:20px;}
+    .steps{display:flex;justify-content:center;flex-wrap:wrap;gap:50px;}
+    .step{max-width:250px;text-align:center;}
+    .step img{width:40px;margin-top:20px;}
+    .step h3{margin:15px 0;color:#fff;}
+    .step p{font-size:14px;line-height:1.5;}
+    .arrow{align-self:center;font-size:24px;color:#fff;}
+
+    /* Footer */
+    .footer{background:#002060;color:white;padding:20px;}
+    .footer-container{display:flex;flex-wrap:wrap;justify-content:space-between;}
+    .footer-col{flex:1 1 200px;margin:10px;}
+    .footer-col h3{color:#fccd0a;margin-bottom:15px;}
+    .footer-col ul{list-style:none;padding:0;}
+    .footer-col ul li{margin:7px 0;}
+    .brand p{margin:10px 0;}
+    .social-icons i{font-size:20px;margin-right:15px;cursor:pointer;}
+    .footer-bottom{text-align:center;padding:15px;background:#000033;margin-top:40px;}
+  </style>
+
+<body>
+
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo"><img src="file:///D:/VVJK%20LOGO%20-%20services%20.jpg" alt="Logo"></div>
+  <div class="hamburger" onclick="toggleMenu()">☰</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="VVJK.HTML">Home</a></li>
+    <li><a href="ABOUT.HTML">About Us</a></li>
+    <li class="dropdown">
+      <a href="#">Our Service ▼</a>
+      <div class="dropdown-content">
+        <a href="DEEP CLEANING SERVICE.HTML">Deep Cleaning</a>
+          <a href="Painting Service.HTML">Painting</a>
+          <a href="Interior Service.HTML">Interior</a>
+          <a href="Electrical Service.HTML">Electrical</a>
+          <a href="Plumbing Service.HTML">Plumbing</a>
+          <a href="Renovation works.HTML">Renovation</a>
+          <a href="Pest Control Service.html">Pest Control</a>
+          <a href="Waterproofing.html">Waterproofing</a>
+          <a href="Ac Service.html">Ac Service</a>
+      </div>
+    </li>
+    <li><a href="BLOG.HTML">Blog</a></li>
+    <li><a href="BOOK A SERVICE.HTML">Book Now</a></li>
+  </ul>
+</nav>
+
+<script>
+function toggleMenu(){document.getElementById("navLinks").classList.toggle("active");}
+</script>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>AC SERVICES</h1>
+    <p>Reliable AC repair, installation & maintenance.<br>
+       Keeping your spaces cool & comfortable year-round.</p>
+  </div>
+</section>
+
+<!-- Services Cards -->
+<div class="container">
+  <div class="card">
+    <img src="https://airtasker-seo-assets-prod.s3.amazonaws.com/en_US/1742460159447-air-conditioner-installation-cost-hero.jpg">
+    <div class="card-content">
+      <h3>AC Installation</h3>
+      <a href="AC-service1.html" class="btn">Book Now</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://5.imimg.com/data5/SELLER/Default/2024/3/403356610/FR/RT/SR/109803268/spilt-ac-general-service-500x500.png" alt="AC Repair">
+    <div class="card-content">
+      <h3>AC Repair</h3>
+      <a href="AC-service2.html" class="btn">Book Now</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://5.imimg.com/data5/SELLER/Default/2023/8/335393699/TK/EE/WF/42540115/ac-gas-refilling-service.jpeg" alt="Gas Refilling">
+    <div class="card-content">
+      <h3>AC Gas Refilling</h3>
+      <a href="AC-service3.html" class="btn">Book Now</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://i0.wp.com/www.clapyfy.com/wp-content/uploads/2022/09/IMG_20221227_160227_800_x_500_pixel-1.jpg?fit=800%2C500&ssl=1" alt="AC Cleaning">
+    <div class="card-content">
+      <h3>AC Cleaning</h3>
+      <a href="AC-service4.html" class="btn">Book Now</a>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- How We Work -->
+<section class="how-we-work">
+  <h2>How We Work</h2>
+  <div class="steps">
+    <div class="step">
+      <img src="https://img.icons8.com/ios-filled/100/ffffff/phone.png" alt="">
+      <h3>Book your service</h3>
+      <p>Schedule your waterproofing service request with us easily.</p>
+    </div>
+    <div class="arrow">→</div>
+    <div class="step">
+      <img src="https://img.icons8.com/ios-filled/100/ffffff/clock--v1.png" alt="">
+      <h3>Site Visit & Quotation</h3>
+      <p>We inspect leakage/dampness and provide the best quotation.</p>
+    </div>
+    <div class="arrow">→</div>
+    <div class="step">
+      <img src="https://img.icons8.com/ios-filled/100/ffffff/home.png" alt="">
+      <h3>Execution</h3>
+      <p>We apply waterproofing using premium materials & techniques.</p>
+    </div>
+    <div class="arrow">→</div>
+    <div class="step">
+      <img src="https://img.icons8.com/ios-filled/50/ffffff/settings.png" alt="">
+      <h3>Hand Over</h3>
+      <p>We complete and hand over your property leak-free and protected.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-col brand">
+      <p>VVJK Home Services, your<br>trusted partner for transforming<br>houses into homes.</p>
+      <div class="social-icons">
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-youtube"></i>
+        <i class="fab fa-linkedin-in"></i>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h3>Services</h3>
+      <ul>
+        <li>Deep Cleaning</li>
+        <li>Painting</li>
+        <li>Interior</li>
+        <li>Electrical</li>
+        <li>Plumbing</li>
+        <li>Waterproofing</li>
+        <li>Renovation</li>
+        <li>Pest Control</li>
+        <li>Waterproofing</li>
+        <li>AC service</li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3>Company</h3>
+      <ul>
+        <li>Home</li>
+        <li>About us</li>
+        <li>Services</li>
+        <li>Blog</li>
+      </ul>
+    </div>
+    <div class="footer-col contact">
+      <h3>Contact</h3>
+      <p><i class="fas fa-envelope"></i> info@vvjkhomeservices.com</p>
+      <p><i class="fas fa-phone"></i> Call: +91 70100 75201</p>
+      <p><i class="fas fa-map-marker-alt"></i> No.4, Ground Floor, D-Block,<br>2nd Avenue (Extn), Anna Nagar East,<br>Chennai-600 102</p>
+    </div>
+  </div>
+  <div class="footer-bottom"><p>Copyright 2025. All Rights Reserved.</p></div>
+</footer>
+
+</body>
+</html>

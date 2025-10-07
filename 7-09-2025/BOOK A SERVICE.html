@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lavishly+Yours&family=Margarine&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Headline:wght@200..700&family=PT+Sans+Narrow:wght@400;700&family=Satisfy&family=Sora:wght@100..800&family=Yellowtail&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Lavishly+Yours&family=Margarine&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Headline:wght@200..700&family=PT+Sans+Narrow:wght@400;700&family=Satisfy&family=Sora:wght@100..800&family=Yellowtail&display=swap');
+</style>
+<style>
+
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Sora',sans-serif , 'Inter', sans-serif;
+    }
+
+    /* Navbar container */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #fff;
+      border-bottom: 1px solid #eee;
+    }
+
+    /* Logo */
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+    .logo img {
+      height: 50px;
+    }
+
+    /* Menu */
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 34px;
+    }
+
+    .nav-links li  {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .nav-links a  {
+      text-decoration: none;
+      color: #333;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .nav-links li a:hover {
+      color: #a82582;
+    }
+
+
+
+    /* Dropdown */
+    .dropdown {
+      position: relative;
+    }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 20px;
+      left: 0;
+      background: #a82582;
+      min-width: 150px;
+      box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+      z-index: 100;
+    }
+    
+    .dropdown-content a {
+      display: block;
+      padding: 10px;
+      text-decoration: none;
+      color: #ffffff;
+    }
+    .dropdown-content a:hover {
+      background: #ffffff;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    /* Hamburger (hidden on desktop) */
+    .hamburger {
+      display: none;
+      font-size: 26px;
+      cursor: pointer;
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: #fff;
+        flex-direction: column;
+        width: 200px;
+        box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+        padding: 20px;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .hamburger {
+        display: block;
+      }
+    }
+
+
+
+
+
+/* form design */
+
+body {
+        margin: 0;
+        font-family: 'Sora',sans-serif,'Inter', sans-serif;
+        background-color: #a51f6f; /* Purple background */
+    }
+
+.contact-container {
+    display: flex;
+    max-width: 800px;
+    background: white;
+    margin: 50px auto;
+    margin-top:90px;
+    margin-right:400px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.contact-info, .contact-form {
+    flex: 1;
+    padding: 30px;
+}
+
+.contact-info {
+    background: #fff;
+    text-align: center;
+    border-right: 1px solid #ddd;
+}
+
+.info-box {
+    margin: 30px 0;
+}
+
+.info-box i {
+    font-size: 24px;
+    color: #9b1b60;
+    margin-buttom: 10px;
+}
+
+.info-box h3 {
+    color: #002366;
+    margin-top: 5px;
+}
+
+.info-box p, .info-box a {
+    color: #9b1b60;
+    text-decoration: none;
+}
+}
+
+.contact-form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: none;
+    background: #f2f2f2;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: 'Sora',sans-serif,'Inter', sans-serif;
+}
+
+.contact-form button {
+    background: #002366;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #001244;
+}
+</style>
+</head>
+<body>
+
+
+<!-- navbar -->
+
+  <nav class="navbar">
+    <!-- Logo -->
+    <div class="logo">
+      <img src="file:///D:/VVJK%20LOGO%20-%20services%20.jpg" alt="Logo"> <!-- replace with your logo -->
+    </div>
+
+    <!-- Hamburger -->
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+    <!-- Menu Links -->
+    <ul class="nav-links" id="navLinks">
+      <li><a href="VVJK.HTML">Home</a></li>
+      <li><a href="ABOUT.HTML">About Us</a></li>
+      <li class="dropdown">
+        <a href="#">Our Service ▼</a>
+        <div class="dropdown-content">
+          <a href="DEEP CLEANING SERVICE.HTML">Deep Cleaning</a>
+          <a href="Waterproofing.html">Waterproofing</a>
+          <a href="Painting Service.HTML">Painting</a>
+          <a href="Interior Service.HTML">Interior</a>
+          <a href="Electrical Service.HTML">Electrical</a>
+          <a href="Plumbing Service.HTML">Plumbing</a>
+          <a href="Renovation works.HTML">Renovation</a>
+          <a href="Pest Control Service.html">Pest Control</a>
+          <a href="Ac Service.html">Ac Service</a>
+        </div>
+      </li>
+      <li><a href="BLOG.HTML">Blog</a></li>
+      <li><a href="BOOK A SERVICE.HTML">Book Now</a></li>
+    </ul>
+  </nav>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("active");
+    }
+  </script>
+
+
+
+
+
+<!-- form -->      
+
+<div class="contact-container">
+    <div class="contact-info">
+        <div class="info-box">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3>Address</h3>
+            <p>No.4, Ground Floor, D-Block, 2nd Avenue (Extn), Anna Nagar East,Chennai-600 102</p>
+        </div>
+        <div class="info-box">
+            <i class="fas fa-phone"></i>
+            <h3>Phone</h3>
+            <p>+91 70100 75201</p>
+        </div>
+        <div class="info-box">
+            <i class="fas fa-envelope"></i>
+            <h3>Email</h3>
+            <p><a href="mailto:info@vvjkhomeservices.com">info@vvjkhomeservices.com</a></p>
+        </div>
+    </div>
+
+    <div class="contact-form">
+        <h2 style="color: #9b1b60;">Contact Us</h2>
+        <form action="mailto:info@vvjkhomeservices.com" method="post" enctype="text/plain">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="text" placeholder="Phone" required>
+
+            <select required>
+                <option value="">Type of enquiry</option>
+                <option>Deep Cleaning</option>
+                <option>Painting</option>
+                <option>Interior</option>
+                <option>Electrical</option>
+                <option>Plumbing</option>
+                <option>Renovation</option>
+                <option>Pest Control</option>
+                <option>Waterproofing</option>
+                <option>AC service</option>
+                <option>Other</option>
+            </select>
+
+            <textarea placeholder="Message" rows="5" required></textarea>
+            <button href="mailto:info@vvjkhomeservices.com" type="submit">Send</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>

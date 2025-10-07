@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lavishly+Yours&family=Margarine&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Headline:wght@200..700&family=PT+Sans+Narrow:wght@400;700&family=Satisfy&family=Sora:wght@100..800&family=Yellowtail&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Lavishly+Yours&family=Margarine&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Headline:wght@200..700&family=PT+Sans+Narrow:wght@400;700&family=Satisfy&family=Sora:wght@100..800&family=Yellowtail&display=swap');
+</style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <title>VVJK HOME SERVICES</title>
+ </head>
+  <style>
+  
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Sora',sans-serif , 'Inter', sans-serif;
+    }
+
+    /* Navbar container */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #fff;
+      border-bottom: 1px solid #eee;
+    }
+
+    /* Logo */
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+    .logo img {
+      height: 50px;
+    }
+
+    /* Menu */
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 30px;
+      margin-bottom:1px;
+    }
+
+    .nav-links li  {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .nav-links a  {
+      text-decoration: none;
+      color: #333;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .nav-links li a:hover {
+      color: #a82582;
+    }
+
+
+
+    /* Dropdown */
+    .dropdown {
+      position: relative;
+    }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 20px;
+      left: 0;
+      background: #a82582;
+      min-width: 150px;
+      box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+      z-index: 100;
+    }
+    
+    .dropdown-content a {
+      display: block;
+      padding: 10px;
+      text-decoration: none;
+      color: #ffffff;
+    }
+    .dropdown-content a:hover {
+      background: #ffffff;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    /* Hamburger (hidden on desktop) */
+    .hamburger {
+      display: none;
+      font-size: 26px;
+      cursor: pointer;
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: #fff;
+        flex-direction: column;
+        width: 200px;
+        box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+        padding: 20px;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .hamburger {
+        display: block;
+      }
+    }
+
+
+
+
+    
+  
+    /* Reset defaults */
+
+body {
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 500px; /* Desktop height */
+  background: url('file:///D:/WEBSITE/Html%20&%20Css/DEEP%20CLEANING.jpg') center/cover no-repeat; /* replace with your image path */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Transparent overlay for readability */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+/* Centered text */
+.hero-content {
+  position: relative;
+  text-align: center;
+  padding: 10px 20px;
+}
+
+.hero-content h1 {
+  font-size: 70px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.hero-content p {
+  margin-top: 10px;
+  font-size: 15px;
+  text-align:center;
+  color: #fccd0a;
+}
+
+
+/* ✅ Responsive Styles */
+@media (max-width: 768px) {
+  .hero {
+    height: 200px; /* Tablet */
+  }
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+  .hero-content p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    height: 150px; /* Mobile */
+  }
+  .hero-content h1 {
+    font-size: 1.5rem;
+  }
+  .hero-content p {
+    font-size: 0.8rem;
+  }
+}
+
+
+
+
+/* Service card*/  
+
+
+body {
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+      margin-top:50px;
+    }
+
+    .card {
+      background: #ececec;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      margin: 0 0 10px;
+      color: #002060;
+      text-align:center;
+    }
+
+      .btn {
+      display: inline-block;
+      margin-left:90px;
+      background: #a92581;
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-size: 14px;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background:#002060;
+    }
+
+
+   
+
+/* ===== GALLERY SECTION ===== */
+.gallery-section {
+  text-align: center;
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 0 15px;
+}
+
+.gallery-section h2 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+  color: #002060;
+}
+
+/* Grid Layout */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* Gallery Item */
+.gallery-item {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;   /* Maintains same ratio */
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+/* Images */
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.5s ease-in-out;
+  display: block;
+}
+
+/* After Image (hidden initially) */
+.gallery-item .after {
+  position: absolute;
+  inset: 0;   /* shorthand for top, right, bottom, left = 0 */
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+/* Hover Effect */
+.gallery-item:hover .after,
+.gallery-item:active .after {
+  opacity: 1;
+}
+
+.gallery-item:hover .before,
+.gallery-item:active .before {
+  opacity: 0;
+}
+
+/* ===== RESPONSIVE TEXT ===== */
+@media (max-width: 768px) {
+  .gallery-section h2 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery-section {
+    margin: 30px auto;
+  }
+
+  .gallery-section h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+}
+
+/* how-we-work*/
+
+body {
+      margin: 0;
+      background-color: #fff;
+    }
+
+    .how-we-work {
+      background-color: #a92581;
+      padding: 10px 20px;
+      text-align: center;
+      color: white;
+      margin-top:80px;
+    }
+
+    .how-we-work h2 {
+      font-size: 35px;
+      margin-top: 20px;
+      margin-left:5px;
+      color:#fccd0a;
+      position: relative;
+    }
+
+    .steps {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+
+    .step {
+      flex: 1;
+      max-width: 250px;
+      text-align: center;
+    }
+
+    .step img {
+      width: 40px;
+      height: 40px;
+      margin-top: 25px;
+      color:white;
+    }
+
+    .step h3 {
+      font-size: 20px;
+      margin-bottom: 25px;
+      color: #fff;
+      text-align: center;
+    }
+
+    .step p {
+      font-size: 14px;
+      color: #ffffff;
+      line-height: 1.5;
+    }
+
+    .arrow {
+      font-size: 24px;
+      color: #fff;
+      align-self: center;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .steps {
+        flex-direction: column;
+        align-items: center;
+      }
+    
+      .arrow {
+        
+        color:;
+      }
+    }
+
+
+
+/* footer */
+ 
+.footer {
+  background-color:#002060;
+  color: white;
+  position: bottom;
+  padding: 20px 20px;
+  
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.footer-col {
+  flex: 1 1 200px;
+  margin: 10px;
+}
+
+
+.footer-col h3{
+  color:#fccd0a;
+  margin-bottom: 15px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin: 7px 0;
+}
+
+.brand p {
+  margin: 10px 0;
+  color: white;
+  margin-top: 10px;
+}
+
+.social-icons {
+  margin-top: 15px;
+}
+
+.social-icons i {
+  font-size: 20px;
+  margin-right: 15px;
+  color: white;
+  cursor: pointer;
+}
+
+.contact p {
+  margin: 10px 0;
+  color: white;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 15px;
+  background-color: #000033;
+  color: white;
+  margin-top: 40px;
+}
+
+</style>
+
+
+
+
+<body>
+
+<!-- navbar -->
+
+  <nav class="navbar">
+    <!-- Logo -->
+    <div class="logo">
+      <img src="file:///D:/VVJK%20LOGO%20-%20services%20.jpg" alt="Logo"> <!-- replace with your logo -->
+    </div>
+
+    <!-- Hamburger -->
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+    <!-- Menu Links -->
+    <ul class="nav-links" id="navLinks">
+      <li><a href="VVJK.HTML">Home</a></li>
+      <li><a href="ABOUT.HTML">About Us</a></li>
+      <li class="dropdown">
+        <a href="#">Our Service ▼</a>
+        <div class="dropdown-content">
+          <a href="DEEP CLEANING SERVICE.HTML">Deep Cleaning</a>
+          <a href="Painting Service.HTML">Painting</a>
+          <a href="Interior Service.HTML">Interior</a>
+          <a href="Electrical Service.HTML">Electrical</a>
+          <a href="Plumbing Service.HTML">Plumbing</a>
+          <a href="Renovation works.HTML">Renovation</a>
+          <a href="Pest Control Service.html">Pest Control</a>
+          <a href="Waterproofing.html">Waterproofing</a>
+          <a href="Ac Service.html">Ac Service</a>
+        </div>
+      </li>
+      <li><a href="BLOG.HTML">Blog</a></li>
+      <li><a href="BOOK A SERVICE.HTML">Book Now</a></li>
+    </ul>
+  </nav>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("active");
+    }
+  </script>
+
+
+
+
+<!-- banner -->
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>DEEP CLEANING</h1>
+      <p>A complete cleaning solution that removes dirt, dust,and germs from every<br> corner of your space.  Keep your home or office fresh, hygienic, and spotless</p>
+    </div>
+  </section>
+
+
+
+
+<div class="container">
+    <!-- Card 1 -->
+    <div class="card">
+      
+      <div class="card-content">
+        <img src="https://t4.ftcdn.net/jpg/03/08/98/99/360_F_308989985_Y4psm5ku7LR7lkxbzMlPGp4Xs4i2OKIn.jpg" alt="Project Image">
+        <h3>Toilet Cleaning</h3>
+        
+        <a href="Deep 1.html" class="btn">Book Now</a>
+
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+      
+      <div class="card-content">
+        <img src="https://jamesbonddrycleaners.com/wp-content/uploads/2025/03/sofa-clening.jpg" alt="Project Image">
+        <h3>Sofa Cleaning</h3>
+        
+        <a href="Deep 2.html" class="btn">Book Now</a>
+
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+      
+      <div class="card-content">
+        <img src="https://img.freepik.com/free-photo/woman-holding-r…cooker_651396-2881.jpg?semt=ais_hybrid&w=740&q=80" alt="Project Image">
+        <h3>Kitchen Cleaning</h3>
+        
+        <a href="Deep 3.html" class="btn">Book Now</a>
+
+      </div>
+    </div>
+
+    <!-- Repeat until 9 cards -->
+    <div class="card">
+      
+      <div class="card-content">
+        <img src="https://www.cnet.com/a/img/resize/4cfcf0a76f06cfd46551c5fdb3f77362c618aeb6/hub/2023/04/14/9cacb2b9-c38a-4454-a82c-947b632e0710/clean-empty-house-gettyimages-1031043754.jpg?auto=webp&fit=crop&height=900&width=1200" alt="Project Image">
+        <h3>Unoccupied Home Cleaning</h3>
+        
+        <a href="Deep 4.html" class="btn">Book Now</a>
+
+      </div>
+    </div>
+
+    <div class="card">
+      
+      <div class="card-content">
+        <img src="https://t3.ftcdn.net/jpg/04/04/14/04/360_F_404140471_f739JZcSgTRyXGQRmIeDfCAGzqjkTm3z.jpg" alt="Project Image">
+        <h3>Occupied Home Cleaning</h3>
+        
+        <a href="Deep 5.html" class="btn">Book Now</a>
+
+      </div>
+    </div>
+
+    <div class="card">
+      
+      <div class="card-content">
+        <img src="https://cdcleanings.com/wp-content/uploads/2016/08/%E8%A3%85%E4%BF%AE%E4%BF%9D%E6%B4%81.png" alt="Project Image">
+        <h3>After Interior Cleaning</h3>
+        
+        <a href="Deep 6.html" class="btn">Book Now</a>
+
+      </div>
+    </div>
+
+    <div class="card">
+      
+      <div class="card-content">
+        <img src="https://dasscleaningservices.in/wp-content/uploads/2023/10/Office_desk_clean-570x400-2.jpg" alt="Project Image">
+        <h3>Office Cleaning</h3>
+       
+        <a href="Deep 7.html" class="btn">Book Now</a>
+
+      </div>
+    </div>
+
+    <div class="card">
+      
+      <div class="card-content">
+        <img src="https://t3.ftcdn.net/jpg/02/60/30/60/360_F_260306099_E9I6m8GW1jyFBLNl5mVBRxDU5SVqLuYQ.jpg" alt="Project Image">
+        <h3>Mattress Cleaning</h3>
+        
+        <a href="Deep 8.html" class="btn">Book Now</a>
+
+      </div>
+    </div>
+
+    <div class="card">
+      
+      <div class="card-content">
+        <img src="  https://tankroservices.in/images/Sump-Cleaning-Services.jpg" alt="Project Image">
+        <h3>Tank And Sump Cleaning</h3>
+        
+        <a href="Deep 9.html" class="btn">Book Now</a>
+
+      </div>
+    </div>
+  </div>
+
+
+<!-- Gallery -->
+
+<div class="gallery-section">
+  <h2>OUR GALLERY</h2>
+  <div class="gallery">
+    <!-- Image 1 -->
+    <div class="gallery-item">
+      <img src="file:///D:/STALL/VIDEO/BEFORE/3.jpg" alt="Before" class="before">
+      <img src="file:///D:/STALL/VIDEO/AFTER/4.jpg" alt="After" class="after">
+    </div>
+    <!-- Image 2 -->
+    <div class="gallery-item">
+      <img src="file:///D:/STALL/VIDEO/BEFORE/2.jpg" alt="Before" class="before">
+      <img src="file:///D:/STALL/VIDEO/AFTER/3.jpg" alt="After" class="after">
+    </div>
+    <!-- Image 3 -->
+    <div class="gallery-item">
+      <img src="file:///D:/SITE%20VIDEOS/HOME%20SERVICE/Adyar%20tank%20cleaning.comp/WhatsApp%20Image%202025-04-19%20at%203.48.02%20PM.jpeg" alt="Before" class="before">
+      <img src="file:///D:/SITE%20VIDEOS/HOME%20SERVICE/Adyar%20tank%20cleaning.comp/WhatsApp%20Image%202025-04-19%20at%203.48.00%20PM.jpeg" alt="After" class="after">
+    </div>
+    <!-- Image 4 -->
+    <div class="gallery-item">
+      <img src="file:///D:/SITE%20VIDEOS/HOME%20SERVICE/Adyar%20tank%20cleaning.comp/WhatsApp%20Image%202025-04-19%20at%203.48.05%20PM.jpeg" alt="Before" class="before">
+      <img src="file:///D:/SITE%20VIDEOS/HOME%20SERVICE/Adyar%20tank%20cleaning.comp/WhatsApp%20Image%202025-04-19%20at%203.47.58%20PM.jpeg" alt="After" class="after">
+    </div>
+    
+    <!-- Image 6 -->
+    <div class="gallery-item">
+      <img src="file:///D:/SITE%20VIDEOS/HOME%20SERVICE/Deep%20cleaning%20perambur%20raja/WhatsApp%20Image%202025-07-11%20at%206.22.21%20PM.jpeg" alt="Before" class="before">
+      <img src="file:///D:/SITE%20VIDEOS/HOME%20SERVICE/Deep%20cleaning%20perambur%20raja/WhatsApp%20Image%202025-07-11%20at%206.22.20%20PM%20(1).jpeg" alt="After" class="after">
+    </div>
+    <!-- Image 7 -->
+    <div class="gallery-item">
+      <img src="file:///D:/SITE%20VIDEOS/HOME%20SERVICE/Deep%20Cleaning.Tondiarpet/BEFORE/11SDGT.jpg" alt="Before" class="before">
+      <img src="file:///D:/SITE%20VIDEOS/HOME%20SERVICE/Deep%20Cleaning.Tondiarpet/COMPLETED/8CFTR.jpg" alt="After" class="after">
+    </div>
+    <!-- Image 8 -->
+    <div class="gallery-item">
+      <img src="file:///D:/SITE%20VIDEOS/HOME%20SERVICE/Deep%20cleaning%20perambur%20raja/WhatsApp%20Image%202025-07-11%20at%205.25.39%20PM.jpeg" alt="Before" class="before">
+      <img src="file:///D:/SITE%20VIDEOS/HOME%20SERVICE/Deep%20cleaning%20perambur%20raja/WhatsApp%20Image%202025-07-11%20at%205.25.41%20PM.jpeg" alt="After" class="after">
+    </div>
+    <!-- Image 9 -->
+    <div class="gallery-item">
+      <img src="file:///D:/SITE%20VIDEOS/HOME%20SERVICE/Ashok%20nagar%20-%20deep%20cleaning/1.jpg" alt="Before" class="before">
+      <img src="file:///D:/SITE%20VIDEOS/HOME%20SERVICE/Ashok%20nagar%20-%20deep%20cleaning/2.jpg" alt="After" class="after">
+    </div>
+  </div>
+</div>
+
+<!-- how-we-work -->
+
+<section class="how-we-work">
+
+    <h2>How We Work</h2>
+    <div class="steps">
+      <!-- Step 1 -->
+      <div class="step">
+        <img src="https://img.icons8.com/ios-filled/100/ffffff/phone.png" alt="Register Icon">
+        <h3>Book your service</h3>
+        <p>
+          Schedule your Service Request on the Call<br/>
+        </p>
+      </div>
+
+      <div class="arrow">→</div>
+
+      <!-- Step 2 -->
+      <div class="step">
+        <img src="https://img.icons8.com/ios-filled/100/ffffff/clock--v1.png" alt="Clock Icon">
+        <h3>Site Visit & Quotation</h3>
+        <p>
+          We visit the site to assess its condition, then provide a quotation
+        </p>
+      </div>
+
+      <div class="arrow">→</div>
+
+      <!-- Step 3 -->
+      <div class="step">
+        <img src="https://img.icons8.com/ios-filled/100/ffffff/home.png" alt="Home Icon">
+        <h3>Execution</h3>
+        <p>
+          Efficiently executing site work with precision, safety, and timely delivery
+        </p>
+      </div>
+    
+    <div class="arrow">→</div>
+
+      <!-- Step 4 -->
+      <div class="step">
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/settings.png" alt="Solution Icon">
+        <h3>Hand over</h3>
+        <p>
+          Site work has been completed and formally handed over for your use
+        </p>
+      </div>
+  </div>
+  </section>
+
+
+
+<!-- footer design -->
+ 
+
+<footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col brand">
+        <p>VVJK Home Services, your<br>trusted partner for transforming<br> houses into homes.</p>
+        <div class="social-icons">
+          <i class="fab fa-facebook-f"></i>
+          <i class="fab fa-twitter"></i>
+          <i class="fab fa-youtube"></i>
+          <i class="fab fa-linkedin-in"></i>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Services</h3>
+        <ul>
+          <li>Deep Cleaning</li>
+        <li>Painting</li>
+        <li>Interior</li>
+        <li>Electrical</li>
+        <li>Plumbing</li>
+        <li>Waterproofing</li>
+        <li>Renovation</li>
+        <li>Pest Control</li>
+        <li>Waterproofing</li>
+        <li>AC service</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Company</h3>
+        <ul>
+          <li>Home</li>
+          <li>About us</li>
+          <li>Services</li>
+          <li>Blog</li>
+        </ul>
+      </div>
+
+      <div class="footer-col contact">
+        <h3>Contact</h3>
+        <p><i class="fas fa-envelope"></i> info@vvjkhomeservices.com</p>
+        <p><i class="fas fa-phone"></i> Call: +91 70100 75201</p>
+        <p><i class="fas fa-map-marker-alt"></i> No.4, Ground Floor, D-Block,<br> 2nd Avenue (Extn),
+        Anna Nagar East,<br>Chennai-600 102</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>Copyright 2025. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

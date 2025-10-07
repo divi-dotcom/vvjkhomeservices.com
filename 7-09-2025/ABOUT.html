@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lavishly+Yours&family=Margarine&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Headline:wght@200..700&family=PT+Sans+Narrow:wght@400;700&family=Satisfy&family=Sora:wght@100..800&family=Yellowtail&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Lavishly+Yours&family=Margarine&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Headline:wght@200..700&family=PT+Sans+Narrow:wght@400;700&family=Satisfy&family=Sora:wght@100..800&family=Yellowtail&display=swap');
+</style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <title>VVJK HOME SERVICES</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </head>
+  <style>
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Sora',sans-serif , 'Inter', sans-serif;
+    }
+
+    /* Navbar container */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #fff;
+      border-bottom: 1px solid #eee;
+    }
+
+    /* Logo */
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+    .logo img {
+      height: 50px;
+    }
+
+    /* Menu */
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 30px;
+      margin-bottom:1px;
+    }
+
+    .nav-links li  {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .nav-links a  {
+      text-decoration: none;
+      color: #333;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .nav-links li a:hover {
+      color: #a82582;
+    }
+
+
+
+    /* Dropdown */
+    .dropdown {
+      position: relative;
+    }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 20px;
+      left: 0;
+      background: #a82582;
+      min-width: 150px;
+      box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+      z-index: 100;
+    }
+    
+    .dropdown-content a {
+      display: block;
+      padding: 10px;
+      text-decoration: none;
+      color: #ffffff;
+    }
+    .dropdown-content a:hover {
+      background: #ffffff;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    /* Hamburger (hidden on desktop) */
+    .hamburger {
+      display: none;
+      font-size: 26px;
+      cursor: pointer;
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: #fff;
+        flex-direction: column;
+        width: 200px;
+        box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+        padding: 20px;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .hamburger {
+        display: block;
+      }
+    }
+
+
+    
+/* Reset defaults */
+
+body {
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 500px; /* Desktop height */
+  background: url('file:///D:/WEBSITE/Html%20&%20Css/ABOUT%20MAIN.jpg') center/cover no-repeat; /* replace with your image path */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Transparent overlay for readability */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+/* Centered text */
+.hero-content {
+  position: relative;
+  text-align: center;
+  padding: 10px 20px;
+}
+
+.hero-content h1 {
+  font-size: 70px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.hero-content p {
+  margin-top: 10px;
+  font-size: 25px;
+  color: #fccd0a;
+}
+
+
+/* ✅ Responsive Styles */
+@media (max-width: 768px) {
+  .hero {
+    height: 200px; /* Tablet */
+  }
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+  .hero-content p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    height: 150px; /* Mobile */
+  }
+  .hero-content h1 {
+    font-size: 1.5rem;
+  }
+  .hero-content p {
+    font-size: 0.8rem;
+  }
+}
+    
+
+
+/* About us */  
+
+    body {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      line-height: 1.6;
+      background: #fff;
+      color: #333;
+    }
+
+    .about-section {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      padding: 60px 10%;
+      flex-wrap: wrap;
+    }
+
+    /* Left image */
+    .about-img {
+      flex: 1;
+      min-width: 300px;
+    }
+    .about-img img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    /* Right content */
+    .about-content {
+      flex: 1.2;
+      min-width: 300px;
+    }
+
+
+    .about-content h5 {
+      font-size: 14px;
+      letter-spacing: 2px;
+      color: #9c0a75;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .about-content h2 {
+      color:#002060;
+      font-size: 36px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .about-content p {
+      font-size: 16px;
+      margin-bottom: 20px;
+      color: #555;
+      text-align:justify;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #9c0a75;
+      color: #fff;
+      padding: 12px 28px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #7b075c;
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .about-section {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .about-content h2 {
+        font-size: 28px;
+      }
+    }
+
+
+
+
+
+
+    /* Mission / Vision / Values 1 */
+    body {
+      margin: 0;
+      color: #333;
+      line-height:1.6;
+      background: #fff;
+    }
+
+    .mvv-section {
+      text-align: center;
+      width:90%;
+      height:50%;
+      max-width:1000px;
+      margin: 50px auto;
+      margin-top:-650px;
+    }
+
+    .mvv-block {
+      margin-bottom: -10px;
+      justify-content: space-between;
+    }
+
+    .mvv-block h2 {
+      font-size: 30px;
+      font-weight: bold;
+      color: #002060;
+      text-transform: uppercase;
+      margin-top:700px;
+    }
+
+    .mvv-block h2::after {
+      content: "";
+      display: block;
+      width: 50px;
+      height: 2px;
+      background: #a92581;
+      margin: 8px auto;  
+    }
+
+    .mvv-block p {
+      position: relative;
+      font-size: 16px;
+      color: #444;
+      margin: 10px auto;
+    }
+
+    /* Responsive */
+    @media(max-width: 768px) {
+      .mvv-block h2 {
+        font-size: 18px;
+    }
+
+      .mvv-block p {
+        font-size: 15px;
+      }
+    }
+ 
+
+
+ body {
+      margin: 0;
+      color: #333;
+      line-height:1.6;
+      background: #fff;
+    }
+
+    .mvv-section-1 {
+      text-align: center;
+      width:90%;
+      height:50%;
+      max-width:1000px;
+      margin: 50px auto;
+      margin-top:-600px;
+    }
+
+    .mvv-block-1 {
+      margin-bottom: -10px;
+      justify-content: space-between;
+    }
+
+    .mvv-block-1 h2 {
+      font-size: 30px;
+      font-weight: bold;
+      color: #002060;
+      text-transform: uppercase;
+      margin-top:700px;
+    }
+
+    .mvv-block-1 h2::after {
+      content: "";
+      display: block;
+      width: 50px;
+      height: 2px;
+      background: #a92581;
+      margin: 8px auto;  
+    }
+
+    .mvv-block-1 p {
+      position: relative;
+      font-size: 16px;
+      color: #444;
+      margin: 10px auto;
+    }
+
+    /* Responsive */
+    @media(max-width: 768px) {
+      .mvv-block-1 h2 {
+        font-size: 18px;
+    }
+
+      .mvv-block-1 p {
+        font-size: 15px;
+      }
+    }
+ 
+
+
+
+ body {
+      margin: 0;
+      color: #333;
+      line-height:1.6;
+      background: #fff;
+    }
+
+    .mvv-section-2 {
+      text-align: center;
+      width:90%;
+      height:50%;
+      max-width:1000px;
+      margin: 50px auto;
+      margin-top:-600px;
+      margin-bottom:150px;
+    }
+
+    .mvv-block-2 {
+      margin-bottom: -10px;
+      justify-content: space-between;
+    }
+
+    .mvv-block-2 h2 {
+      font-size: 30px;
+      font-weight: bold;
+      color: #002060;
+      text-transform: uppercase;
+      margin-top:700px;
+    }
+
+    .mvv-block-2 h2::after {
+      content: "";
+      display: block;
+      width: 50px;
+      height: 2px;
+      background: #a92581;
+      margin: 8px auto;  
+    }
+
+    .mvv-block-2 p {
+      position: relative;
+      font-size: 16px;
+      color: #444;
+      margin: 10px auto;
+    }
+
+    /* Responsive */
+    @media(max-width: 768px) {
+      .mvv-block-2 h2 {
+        font-size: 18px;
+    }
+
+      .mvv-block-2 p {
+        font-size: 15px;
+      }
+    }
+
+
+/* Testimonials*/
+
+  /* General styles */
+.testimonial-section {
+  
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.testimonial-section h3 {
+  font-size: 20px;
+  font-weight:bolder;
+  color: #a92581;
+  margin-bottom: 5px;
+  letter-spacing: 2px;
+}
+
+.testimonial-section h2 {
+  font-size: 35px;
+  font-weight:bolder;
+  margin-bottom: 30px;
+  color: #002060;
+}
+
+.testimonial-section h2::after {
+      font-weight:bolder;
+      content: "";
+      display: block;
+      width: 50px;
+      height: 2px;
+      background: #a92581;
+      margin: 8px auto;  
+    }
+
+/* Slider container */
+.slider {
+
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* Left/right buttons */
+.mark {
+  background: #a92581;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  padding: 10px 15px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  transition: background 0.3s;
+  z-index: 1;
+}
+.mark:hover {
+  background: #002060;
+}
+
+/* Testimonial container */
+.testimonial-container {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none; /* Firefox */
+}
+.testimonial-container::-webkit-scrollbar {
+  display: none; /* Chrome */
+}
+
+/* Testimonial cards */
+.testimonial-card {
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 20px;
+  min-width: 270px;
+  box-sizing: border-box;
+  text-align: left;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.user-info {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.user-info img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 10px;
+}
+.user-info h4 {
+  margin: 0;
+  font-size: 1rem;
+  color: #a92581;
+}
+.user-info small {
+  color: #777;
+  font-size: 0.85rem;
+}
+.stars {
+  color: #f4b400;
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+.testimonial-card h5 {
+  font-size: 1.1rem;
+  margin: 0 0 5px;
+  color: #002060;
+}
+.testimonial-card p {
+  text-align:justify;
+  font-size: 0.95rem;
+  color: #555;
+  margin: 0;
+}
+
+/* RESPONSIVE STYLES */
+
+/* Tablets and above (default) */
+@media (min-width: 768px) {
+  .testimonial-container {
+    overflow-x: hidden; /* controlled by arrows */
+  }
+  .testimonial-card {
+    min-width: 300px;
+  }
+}
+
+/* Mobile view */
+@media (max-width: 767px) {
+  .slider {
+    flex-direction: column;
+  }
+  .mark {
+    position: absolute;
+    top: 40%;
+    transform: translateY(-50%);
+  }
+  #prev {
+    left: 5px;
+  }
+  #next {
+    right: 5px;
+  }
+  .testimonial-container {
+    gap: 15px;
+    padding: 0 10px;
+  }
+  .testimonial-card {
+    min-width: 80%; /* show one card mostly at a time */
+  }
+  .testimonial-section h2 {
+    font-size: 1.5rem;
+  }
+}
+
+
+
+
+/* how-we-work*/
+
+body {
+      margin: 0;
+      background-color: #fff;
+    }
+
+    .how-we-work {
+      background-color: #a92581;
+      padding: 10px 20px;
+      text-align: center;
+      color: white;
+      margin-top:80px;
+    }
+
+    .how-we-work h2 {
+      font-size: 33px;
+      margin-top: 20px;
+      font-weight:bolder;
+      margin-left:5px;
+      color:#fccd0a;
+      position: relative;
+    }
+
+    .steps {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+
+    .step {
+      flex: 1;
+      max-width: 250px;
+      text-align: center;
+    }
+
+    .step img {
+      width: 40px;
+      height: 40px;
+      margin-top: 20px;
+      color:white;
+    }
+
+    .step h3 {
+      font-size: 20px;
+      margin-bottom: 25px;
+      font-weight:bolder;
+      color: #fff;
+      text-align: center;
+    }
+
+    .step p {
+      font-size: 14px;
+      color: #ffffff;
+      line-height: 1.5;
+    }
+
+    .arrow {
+      font-size: 24px;
+      color: #fff;
+      align-self: center;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .steps {
+        flex-direction: column;
+        align-items: center;
+      }
+    
+
+      .arrow {
+        color:;
+      }
+    }
+
+
+
+/* footer */
+ .footer {
+  background-color:#002060;
+  color: white;
+  position: bottom;
+  padding: 10px 20px; 
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.footer-col {
+  flex: 1 1 200px;
+  margin: 10px;
+}
+
+.footer-col h3{
+  color:#fccd0a;
+  margin-bottom: 15px;
+  font-size:18px;
+  font-weight:bold;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin: 7px 0;
+}
+
+.brand p {
+  margin: 10px 0;
+  color: white;
+  margin-top: 10px;
+}
+
+.social-icons {
+  margin-top: 15px;
+}
+
+.social-icons i {
+  font-size: 20px;
+  margin-right: 15px;
+  color: white;
+  cursor: pointer;
+}
+
+.contact p {
+  margin: 10px 0;
+  color: white;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 5px;
+  background-color: #000033;
+  color: white;
+  margin-top: 10px;
+}
+
+ .footer-bottom p{
+  text-align:center;
+  margin-bottom:10px;
+ }
+
+</style>
+
+<body>
+
+
+
+  <!-- navbar -->
+
+  <nav class="navbar">
+    <!-- Logo -->
+    <div class="logo">
+      <img src="file:///D:/VVJK%20LOGO%20-%20services%20.jpg" alt="Logo"> <!-- replace with your logo -->
+    </div>
+
+    <!-- Hamburger -->
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+    <!-- Menu Links -->
+    <ul class="nav-links" id="navLinks">
+      <li><a href="VVJK.HTML">Home</a></li>
+      <li><a href="ABOUT.HTML">About Us</a></li>
+      <li class="dropdown">
+        <a href="#">Our Service ▼</a>
+        <div class="dropdown-content">
+          <a href="DEEP CLEANING SERVICE.HTML">Deep Cleaning</a>
+          <a href="Waterproofing.html">Waterproofing</a>
+          <a href="Painting Service.HTML">Painting</a>
+          <a href="Interior Service.HTML">Interior</a>
+          <a href="Electrical Service.HTML">Electrical</a>
+          <a href="Plumbing Service.HTML">Plumbing</a>
+          <a href="Renovation works.HTML">Renovation</a>
+          <a href="Pest Control Service.html">Pest Control</a>
+          <a href="Ac Service.html">Ac Service</a>
+        </div>
+      </li>
+      <li><a href="BLOG.HTML">Blog</a></li>
+      <li><a href="BOOK A SERVICE.HTML">Book Now</a></li>
+    </ul>
+  </nav>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("active");
+    }
+  </script>
+
+
+  
+  <!-- banner -->
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>EXPERT PROFESSIONAL</h1>
+      <p>Home Services Book Online</p>
+    </div>
+  </section>
+
+
+
+
+  
+
+<!-- About us-->
+
+
+  <section class="about-section">
+    <!-- Image -->
+    <div class="about-img">
+      <img src="file:///D:/WEBSITE/Html%20&%20Css/ABOUT.jpg" alt="About Us"> <!-- replace with your image -->
+    </div>
+
+    <!-- Content -->
+    <div class="about-content">
+      <h5>About VVJK</h5>
+      <h2>Your Friendly Home Improvement Partner</h2>
+      <p>
+        <b>VVJK Home Services,</b> your trusted partner for transforming houses into homes. With 
+        a commitment  to excellence , we offer a comprehensive  range of professional services,
+        including interior works ,renovations ,electrical ,plumbing ,carpentry ,painting ,flooring
+        & more.
+        At VVJK, we take pride in being a one-stop solution for all your home needs, ensuring convenience and satisfaction. Our dedicated team of experts specializes in delivering high-quality craftsmanship, blending modern aesthetics with functional design. Whether it's a complete home makeover or specific maintenance tasks, we strive to exceed expectations. From seamless services to specialized offerings like deep cleaning, water-proofing, and termite control, we prioritize the well-being and longevity of your living spaces. Embrace worry-free living with VVJK's reliable and efficient solutions. Explore the possibilities with us, where your dream home becomes a reality. At VVJK Home Services, we are your dedicated partners in elevating your living spaces. Trust VVJK for a harmonious blend of expertise, innovation, and personalized care, turning your house into a home you truly love.
+      </p>
+    </div>
+  </section>
+
+
+
+
+  <!-- Mission -->
+  
+  <section class="mvv-section">
+    <div class="mvv-block">
+      <h2>OUR MISSION</h2>
+      <p>
+        Our mission is to deliver exceptional and hassle-free home services, encompassing interior works, renovations,
+        and various maintenance tasks, ensuring homes are not just spaces but reflections of individual lifestyles.
+      </p>
+      </div> 
+      </section>
+    
+  <section class="mvv-section-1">
+    <div class="mvv-block-1">  
+      <h2>OUR VISION</h2>
+      <p>
+        Enhancing homes and lifestyles through top-notch professional services, we envision becoming the foremost
+        choice for individuals seeking reliable and comprehensive home solutions.
+      </p>
+      </div> 
+      </section>
+
+  <section class="mvv-section-2">
+    <div class="mvv-block-1">  
+      <h2>OUR VALUES</h2>
+      <p>
+        Our home services are grounded in unwavering values. Integrity guides every interaction, customer-centricity
+        shapes personalized solutions, and a pursuit of excellence ensures the highest standard in each project. Your
+        satisfaction is our commitment, reflecting a dedication to quality and lasting contentment.
+      </p>
+    </div>
+  </section>
+
+
+
+
+
+<!-- Testimonials-->
+
+<div class="testimonial-section">
+    <h3>TESTIMONIALS</h3>
+    <h2>What our customers say</h2>
+
+    <div class="slider">
+      <button class="mark" id="prev">&#10094;</button>
+      
+      <div class="testimonial-container" id="testimonial-container">
+        
+        <div class="testimonial-card">
+          <div class="user-info">
+            <img src="https://cdn.pixabay.com/photo/2023/02/18/11/00/icon-7797704_640.png" alt="user">
+            <div>
+              <h4>Mrs. Lilly</h4>
+              <small>Feb, 2025</small>
+            </div>
+          </div>
+          <div class="stars">★★★★★</div>
+          <h5>Excellent</h5>
+          <p>Everything good, worth for money, Excellent work, Prompt delivery</p>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="user-info">
+            <img src="https://cdn.pixabay.com/photo/2023/02/18/11/00/icon-7797704_640.png" alt="user">
+            <div>
+              <h4>Mr. Sethumadhavan</h4>
+              <small>Jul, 2025</small>
+            </div>
+          </div>
+          <div class="stars">★★★★★</div>
+          <h5>Good choice!</h5>
+          <p>Their work was really good and I’m happy with the service</p>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="user-info">
+            <img src="https://cdn.pixabay.com/photo/2023/02/18/11/00/icon-7797704_640.png" alt="user">
+            <div>
+              <h4>Mr. Julien</h4>
+              <small>Jul, 2025</small>
+            </div>
+          </div>
+          <div class="stars">★★★★★</div>
+          <h5>Excellent</h5>
+          <p>Happy with the work</p>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="user-info">
+            <img src="https://cdn.pixabay.com/photo/2023/02/18/11/00/icon-7797704_640.png" alt="user">
+            <div>
+              <h4>Mr. Kavitha</h4>
+              <small>Jul, 2025</small>
+            </div>
+          </div>
+          <div class="stars">★★★★★</div>
+          <h5>Satisfied</h5>
+          <p>Excellent Work</p>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="user-info">
+            <img src="https://cdn.pixabay.com/photo/2023/02/18/11/00/icon-7797704_640.png" alt="user">
+            <div>
+              <h4>Mr.Robert Brown</h4>
+              <small>January 12, 2025</small>
+            </div>
+          </div>
+          <div class="stars">★★★★★</div>
+          <h5>Good choice!</h5>
+          <p>The headphones are of good quality and very easy to pair.</p>
+        </div>
+
+
+      </div>
+      
+      <button class="mark" id="next">&#10095;</button>
+    </div>
+  </div>
+
+  <script>
+    const container = document.getElementById('testimonial-container');
+    const next = document.getElementById('next');
+    const prev = document.getElementById('prev');
+
+    next.addEventListener('click', () => {
+      container.scrollBy({ left: 270, behavior: 'smooth' });
+    });
+
+    prev.addEventListener('click', () => {
+      container.scrollBy({ left: -270, behavior: 'smooth' });
+    });
+  </script>
+
+
+
+
+
+<!-- how-we-work -->
+
+<section class="how-we-work">
+
+    <h2>How We Work</h2>
+    <div class="steps">
+      <!-- Step 1 -->
+      <div class="step">
+        <img src="https://img.icons8.com/ios-filled/100/ffffff/phone.png" alt="Register Icon">
+        <h3>Book your service</h3>
+        <p>
+          Schedule your Service Request on the Call<br/>
+        </p>
+      </div>
+
+      <div class="arrow">→</div>
+
+      <!-- Step 2 -->
+      <div class="step">
+        <img src="https://img.icons8.com/ios-filled/100/ffffff/clock--v1.png" alt="Clock Icon">
+        <h3>Site Visit & Quotation</h3>
+        <p>
+          We visit the site to assess its condition, then provide a quotation
+        </p>
+      </div>
+
+      <div class="arrow">→</div>
+
+      <!-- Step 3 -->
+      <div class="step">
+        <img src="https://img.icons8.com/ios-filled/100/ffffff/home.png" alt="Home Icon">
+        <h3>Execution</h3>
+        <p>
+          Efficiently executing site work with precision, safety, and timely delivery
+        </p>
+      </div>
+    
+    <div class="arrow">→</div>
+
+      <!-- Step 4 -->
+      <div class="step">
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/settings.png" alt="Solution Icon">
+        <h3>Hand over</h3>
+        <p>
+          Site work has been completed and formally handed over for your use
+        </p>
+      </div>
+  </div>
+  </section>
+
+
+
+<!-- footer design -->
+ 
+
+<footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col brand">
+        <p>VVJK Home Services, your<br>trusted partner for transforming<br> houses into homes.</p>
+        <div class="social-icons">
+          <i class="fab fa-facebook-f"></i>
+          <i class="fab fa-twitter"></i>
+          <i class="fab fa-youtube"></i>
+          <i class="fab fa-linkedin-in"></i>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Services</h3>
+        <ul>
+          <li>Deep Cleaning</li>
+          <li>Painting</li>
+          <li>Interior</li>
+          <li>Electrical</li>
+          <li>Plumbing</li>
+          <li>Carpentry</li>
+          <li>Renovation</li>
+          <li>Pest Control</li>
+          <li>Waterproofing</li>
+          <li>AC service</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Company</h3>
+        <ul>
+          <li>Home</li>
+          <li>About us</li>
+          <li>Services</li>
+          <li>Blog</li>
+        </ul>
+      </div>
+
+      <div class="footer-col contact">
+        <h3>Contact</h3>
+        <p><i class="fas fa-envelope"></i> info@vvjkhomeservices.com</p>
+        <p><i class="fas fa-phone"></i> Call: +91 70100 75201</p>
+        <p><i class="fas fa-map-marker-alt"></i> No.4, Ground Floor, D-Block,<br> 2nd Avenue (Extn),
+        Anna Nagar East,<br>Chennai-600 102</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>Copyright 2025. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

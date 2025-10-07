@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sofa & Carpet Cleaning</title>
+  <style>
+    body {
+      
+      margin: 0;
+      padding: 20px;
+      background: #fafafa;
+      display: flex;
+      gap: 20px;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 250px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      height: fit-content;
+      position: sticky;
+      top: 20px;
+    }
+
+    .sidebar h3 {
+      font-size: 18px;
+      margin-bottom: 15px;
+      color: #333;
+    }
+
+    .service-option {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 10px 0;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s;
+      background: #fff;
+    }
+
+    .service-option:hover {
+      border-color: #6b46c1;
+      background: #f8f5ff;
+    }
+
+    .service-option img {
+      width: 40px;
+      height: 40px;
+      border-radius: 6px;
+    }
+
+    /* Main content */
+    .main {
+      flex: 1;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 20px;
+    }
+
+    .section {
+      border-bottom: 1px solid #eee;
+      padding: 20px 0;
+    }
+
+    .section:last-child {
+      border-bottom: none;
+    }
+
+    .section h2 {
+      margin-top: 0;
+      font-size: 20px;
+      color: #222;
+    }
+
+    .section p {
+      color: #555;
+      margin: 5px 0 10px;
+    }
+
+    ul {
+      margin: 10px 0;
+      padding-left: 20px;
+      color: #444;
+    }
+
+    .btn {
+      margin-top: 10px;
+      padding: 8px 16px;
+      background: #6b46c1;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #553c9a;
+    }
+
+    /* Active highlight */
+    .active {
+      border-color: #6b46c1;
+      background: #f8f5ff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h3>Select a service</h3>
+    <div class="service-option" onclick="scrollToSection('sofa', this)">
+      <img src="https://img.icons8.com/color/48/sofa.png" alt="sofa">
+      Sofa cleaning
+    </div>
+    <div class="service-option" onclick="scrollToSection('carpet', this)">
+      <img src="https://img.icons8.com/color/48/carpet.png" alt="carpet">
+      Carpet
+    </div>
+    <div class="service-option" onclick="scrollToSection('dining', this)">
+      <img src="https://img.icons8.com/color/48/dining-room.png" alt="dining">
+      Dining table
+    </div>
+    <div class="service-option" onclick="scrollToSection('mattress', this)">
+      <img src="https://img.icons8.com/color/48/bed.png" alt="mattress">
+      Mattress
+    </div>
+    <div class="service-option" onclick="scrollToSection('living', this)">
+      <img src="https://img.icons8.com/color/48/living-room.png" alt="living">
+      Living & Bedroom
+    </div>
+  </div>
+
+  <!-- Main content -->
+  <div class="main">
+    <div id="sofa" class="section">
+      <h2>Sofa cleaning</h2>
+      <p>⭐ 4.86 (270K reviews) | Starts at ₹569 | 40 mins</p>
+      <ul>
+        <li>Dry vacuuming to remove crumbs & dirt particles</li>
+        <li>Wet shampooing on fabric sofa to remove stains & spillages</li>
+      </ul>
+      <button class="btn">Add</button>
+    </div>
+
+    <div id="carpet" class="section">
+      <h2>Carpet cleaning</h2>
+      <p>⭐ 4.80 (100K reviews) | Starts at ₹399</p>
+      <ul>
+        <li>Dry vacuuming to remove crumbs & dirt particles</li>
+        <li>Wet shampooing & vacuuming to remove stains & spillages</li>
+      </ul>
+      <button class="btn">Add</button>
+    </div>
+
+    <div id="dining" class="section">
+      <h2>Dining table & chairs cleaning</h2>
+      <p>⭐ 4.82 (80K reviews) | Starts at ₹459</p>
+      <ul>
+        <li>Cleaning and sanitizing dining table & chairs</li>
+        <li>Stain removal and polishing for fresh look</li>
+      </ul>
+      <button class="btn">Add</button>
+    </div>
+
+    <div id="mattress" class="section">
+      <h2>Mattress cleaning</h2>
+      <p>⭐ 4.84 (95K reviews) | Starts at ₹699</p>
+      <ul>
+        <li>Deep vacuuming to remove dust & allergens</li>
+        <li>Shampoo wash for stains & freshness</li>
+      </ul>
+      <button class="btn">Add</button>
+    </div>
+
+    <div id="living" class="section">
+      <h2>Living & Bedroom cleaning</h2>
+      <p>⭐ 4.90 (120K reviews) | Starts at ₹899</p>
+      <ul>
+        <li>Complete cleaning of living & bedroom space</li>
+        <li>Dusting, vacuuming, and sanitizing</li>
+      </ul>
+      <button class="btn">Add</button>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script>
+    function scrollToSection(id, element) {
+      document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+
+      // Highlight selected service
+      document.querySelectorAll(".service-option").forEach(opt => opt.classList.remove("active"));
+      element.classList.add("active");
+    }
+  </script>
+
+</body>
+</html>
